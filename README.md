@@ -3,7 +3,7 @@
 简体中文 | [English](README.en.md) | [日本語](README.ja.md)
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
-![Version](https://img.shields.io/badge/version-1.0-2ea44f)
+![Version](https://img.shields.io/badge/version-1.01-2ea44f)
 ![License](https://img.shields.io/badge/license-Source--Available%20(Non--Commercial)-orange)
 
 免费的 3D 桌面角色伙伴。导入自己的模型和动作，让它常驻桌面：点一下有反应、长按能拖走、会转头看你，也会跟着音乐跳舞。
